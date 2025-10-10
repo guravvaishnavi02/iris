@@ -4,7 +4,7 @@ go 1.23
 
 require (
 	github.com/kataras/iris/v12 v12.2.11-0.20241123200140-986d8a07c6ba
-	github.com/quic-go/quic-go v0.48.2
+	github.com/quic-go/quic-go v0.49.1
 )
 
 require (
